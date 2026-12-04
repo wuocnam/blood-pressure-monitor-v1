@@ -2,6 +2,22 @@
 
 An Arduino Nano prototype with a pressure sensor, analog conditioning, a cuff pump, and an LCD.
 
+## Physical Prototype and Demo
+
+The V1 PCB was fabricated, assembled, and run as a bench prototype with the pump, valve, and LCD connected. The demo shows the LCD displaying SYS, DIA, and heart rate.
+
+<a href="pcb/prototype-setup.jpg"><img src="pcb/prototype-setup.jpg" width="520" alt="Assembled V1 prototype on the bench with its pump, valve, and LCD"></a>
+
+[Watch the 37-second prototype demo (MP4)](pcb/prototype-demo.mp4)
+
+<details>
+<summary>More photos of the prototype</summary>
+<p>
+<a href="pcb/prototype-front.jpg"><img src="pcb/prototype-front.jpg" width="245" alt="Front view of the assembled V1 PCB"></a>
+<a href="pcb/prototype-lcd.jpg"><img src="pcb/prototype-lcd.jpg" width="245" alt="Close-up of the LCD during the V1 bench demo"></a>
+</p>
+</details>
+
 ## How It Works
 
 ```text
