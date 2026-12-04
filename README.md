@@ -8,7 +8,9 @@ The V1 PCB was fabricated, assembled, and run as a bench prototype with the pump
 
 <a href="pcb/prototype-setup.jpg"><img src="pcb/prototype-setup.jpg" width="520" alt="Assembled V1 prototype on the bench with its pump, valve, and LCD"></a>
 
-[Watch the 37-second prototype demo (MP4)](pcb/prototype-demo.mp4)
+https://github.com/user-attachments/assets/fc25eb93-f00f-4e4e-8de4-ee834e21ff59
+
+[Download the original MP4](https://github.com/wuocnam/blood-pressure-monitor-v1/raw/refs/heads/main/pcb/prototype-demo.mp4)
 
 <details>
 <summary>More photos of the prototype</summary>
